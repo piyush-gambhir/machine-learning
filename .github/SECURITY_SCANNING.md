@@ -1,6 +1,6 @@
 # Security scanning
 
-CodeQL checks Python and GitHub Actions. Ruff 0.17.3 checks Python and notebooks without
+CodeQL checks Python and GitHub Actions. Ruff 0.17.6 checks Python and notebooks without
 executing examples. Twitter credentials are read from environment variables. Flask debug mode
 is off, audio playback avoids a shell, and housing-data extraction uses Python 3.12's safe
 `data` filter.
