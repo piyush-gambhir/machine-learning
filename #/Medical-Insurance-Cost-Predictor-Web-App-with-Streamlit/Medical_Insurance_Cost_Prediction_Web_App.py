@@ -21,6 +21,10 @@ def medical_insurance_cost_prediction(input_data):
 
     input_data_reshaped = input_data_as_numpy_array.reshape(1,-1)
 
+    # scikit-learn >= 1.4 forests accept NaN; keep rejecting it as before.
+    if np.isnan(input_data_reshaped.astype(np.float64)).any():
+        raise ValueError('Input X contains NaN.')
+
     prediction = loaded_model.predict(input_data_reshaped)
     print(prediction)
 
